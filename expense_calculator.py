@@ -13,7 +13,7 @@ other = float(input("Enter other monthly expenses (£): "))
 
 total_expenses = rent + food + transport + other
 balance = income - total_expenses
-
+Calculate the money remaining after all monthly expenses
 print("\n========== MONTHLY SUMMARY ==========")
 print(f"Monthly income: £{income:.2f}")
 print(f"Total expenses: £{total_expenses:.2f}")
